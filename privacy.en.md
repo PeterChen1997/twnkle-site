@@ -4,13 +4,13 @@ lang: en-US
 ---
 # Twnkle Privacy Policy
 
-Effective date: 2026-10-19
+Effective date: 2026-11-15
 
-Twnkle (the "App") is a local-first reminder tool. Our principle is simple: **your data stays on your own devices and in your own iCloud, and we do not collect any of your personal information.** The only exceptions are the ones described below: "Anonymous Usage Stats" (see Section 1) sends anonymous activity records, which contain none of your content, to a statistics service we host ourselves, and you can turn it off at any time; the Android and Mac versions request a version manifest from our website when they check for updates (see Section 1); and unlocking Pro on Android requires you to email us yourself to request an activation code (see Section 4).
+Twnkle (the "App") is a local-first reminder tool. Our principle is simple: **your data stays on your own devices and in your own iCloud, and we do not collect any of your personal information.** The only exceptions are the ones described below: "Anonymous Usage Stats" (see Section 1) sends anonymous activity records, which contain none of your content, to a statistics service we host ourselves, and if the App hits an error or crashes it also sends an anonymous crash report (see Section 1); both share one switch that you can turn off at any time; the Android and Mac versions request a version manifest from our website when they check for updates (see Section 1); and unlocking Pro on Android requires you to email us yourself to request an activation code (see Section 4).
 
 ## 1. What Data We Collect
 
-**We do not collect personal information.** The App has no account system and does not include any third-party analytics or advertising SDKs. Everything you enter in the App, such as reminder content, times, and voice transcription results, is stored only in the local database on your device and is not sent to our servers.
+**We do not collect personal information.** The App has no account system, does not include any advertising SDKs, and does not use any third-party analytics platform; the only third-party service is Sentry, used for crash reports (see below). Everything you enter in the App, such as reminder content, times, and voice transcription results, is stored only in the local database on your device and is not sent to our servers.
 
 ### Anonymous Usage Stats (on by default, can be turned off at any time)
 
@@ -20,7 +20,16 @@ To learn which features people use and where things tend to go wrong, the App se
 - **What is not sent**: anything you enter, such as reminder titles, times, voice transcription text, or backup contents, and any information that could identify you, such as your name, account, phone number, precise location, or advertising identifier.
 - **How to turn it off**: Settings → Data → Anonymous Usage Stats. Once it is off, sending stops immediately and any records not yet sent are deleted. Records that have already been sent cannot be recalled, but they contain no information that could identify you.
 - **At the network level**: as with any network request, the statistics service receives the IP address the request comes from. Umami uses it (together with the system information above) to tell sessions apart, and may use it to infer your approximate country or region.
-- The Mac version does not send Anonymous Usage Stats.
+- Starting with versions released after 2026-11-15, the Mac version also sends Anonymous Usage Stats, recording only actions such as launching, adding an item, completing an item, and checking membership status, plus the macOS version. The switch is in the Mac version under Settings → Data → Anonymous Usage Stats & Crash Reports.
+
+### Anonymous Crash Reports (share the Anonymous Usage Stats switch)
+
+To find and fix crashes and errors quickly, the App (iOS, Android, and Mac) sends a **crash report** to Sentry (sentry.io, a third-party error monitoring service) when it hits an error or crashes.
+
+- **What is sent**: where the error happened and the call stack, the error type, App version, OS version, and device model.
+- **What is not sent**: reminder titles, times, voice transcription text, or anything else you enter. Before sending, the device removes any email addresses, phone numbers, device names, and computer user names that might appear in the report. No screenshots, accounts, or other identifying information are attached.
+- **How to turn it off**: turning off Anonymous Usage Stats (on Mac, Anonymous Usage Stats & Crash Reports) also stops crash reports.
+- **At the network level**: Sentry receives the IP address the request comes from and may use it to infer your approximate country or region; it is not linked to your identity.
 
 ### Checking for Updates (Android and Mac versions)
 
