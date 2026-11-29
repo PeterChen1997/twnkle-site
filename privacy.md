@@ -1,4 +1,6 @@
-# Twnkle 隐私政策
+# 念星 Twnkle 隐私政策
+
+念星（英文名 Twnkle）官网与下载：[blog.peterchen97.cn/twnkle](https://blog.peterchen97.cn/twnkle/)
 
 生效日期：2026-11-15
 

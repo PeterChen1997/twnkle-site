@@ -1,4 +1,6 @@
-# Twnkle 支持
+# 念星 Twnkle 支持
+
+念星（英文名 Twnkle）官网与下载：[blog.peterchen97.cn/twnkle](https://blog.peterchen97.cn/twnkle/)
 
 **一句话记下，到点持续提醒——直到你处理为止。**
 
