@@ -6,6 +6,14 @@ lang: en-US
 
 **Write it down in one sentence. When it's due, Twnkle keeps reminding you until you take care of it.**
 
+## Download and supported devices
+
+- **iPhone**: [App Store](https://apps.apple.com/app/id6807066031), iOS 18 or later; Alarms need iOS 26 or later.
+- **Android**: download the APK from the [Twnkle website](https://blog.peterchen97.cn/twnkle/#android), Android 8.0 or later.
+- **Mac**: download from the [Twnkle website](https://blog.peterchen97.cn/twnkle/#mac), Apple silicon, macOS 12 or later.
+
+See the [Twnkle website](https://blog.peterchen97.cn/twnkle/) (Chinese) for how reminders work on each device.
+
 ## FAQ
 
 **Q: What's the difference between a Notification and an Alarm?**
@@ -22,7 +30,7 @@ Just type a sentence: "tomorrow 3pm meeting", "in 30 min drink water", "every da
 If you're signed in to iCloud and have iCloud Drive turned on, your data is automatically backed up to your own iCloud. After reinstalling, go to Settings → Restore from Backup and choose a snapshot. Your tasks also sync automatically through iCloud between iPhone, iPad, and Mac signed in to the same iCloud account (you can see the sync status in Settings → Sync Across Devices).
 
 **Q: What does Twnkle Pro include? How do I manage my subscription?**
-Pro unlocks unlimited Alarms (including on repeating tasks), voice capture, home screen widgets, Lists, and My Photo wallpaper; the free version lets you try 3 Alarms. You can manage or cancel your subscription in Settings → Apple Account → Subscriptions; after switching devices, restore it in Settings → Restore Purchases; if you have a redeem code, enter it in Settings → Redeem Code. The Android version has no in-app purchases: follow the steps on the paywall to pay with WeChat and email us for an activation code. The Mac version cannot make purchases: unlock Pro on an iPhone signed in to the same iCloud account, and your Mac follows automatically.
+Pro unlocks unlimited Alarms (including on repeating tasks), voice capture, home screen widgets and My Photo wallpaper; Lists are free, and the free version lets you try 3 Alarms. You can manage or cancel your subscription in Settings → Apple Account → Subscriptions; after switching devices, restore it in Settings → Restore Purchases; if you have a redeem code, enter it in Settings → Redeem Code. The Android version has no in-app purchases: follow the steps on the paywall to pay with WeChat and email us for an activation code. The Mac version cannot make purchases: unlock Pro on an iPhone signed in to the same iCloud account, and your Mac follows automatically.
 
 ## Contact Us
 
