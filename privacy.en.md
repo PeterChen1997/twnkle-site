@@ -4,9 +4,9 @@ lang: en-US
 ---
 # Twnkle Privacy Policy
 
-Effective date: 2026-11-15
+Effective date: 2026-12-06
 
-Twnkle (the "App") is a local-first reminder tool. Our principle is simple: **your data stays on your own devices and in your own iCloud, and we do not collect any of your personal information.** The only exceptions are the ones described below: "Anonymous Usage Stats" (see Section 1) sends anonymous activity records, which contain none of your content, to a statistics service we host ourselves, and if the App hits an error or crashes it also sends an anonymous crash report (see Section 1); both share one switch that you can turn off at any time; the Android and Mac versions request a version manifest from our website when they check for updates (see Section 1); and unlocking Pro on Android requires you to email us yourself to request an activation code (see Section 4).
+Twnkle (the "App") is a local-first reminder tool. Our principle is simple: **your data stays on your own devices and in your own iCloud, and we do not collect any of your personal information.** The only exceptions are the ones described below: "Anonymous Usage Stats" (see Section 1) sends anonymous activity records, which contain none of your content, to a statistics service we host ourselves, and if the App hits an error or crashes it also sends an anonymous crash report (see Section 1); both share one switch that you can turn off at any time; on a new iPhone install, while Anonymous Usage Stats is on, the App sends a one-time ad attribution token directly to Apple to check whether the install came from an Apple Ads ad (see Section 1); the Android and Mac versions request a version manifest from our website when they check for updates (see Section 1); and unlocking Pro on Android requires you to email us yourself to request an activation code (see Section 4).
 
 ## 1. What Data We Collect
 
@@ -30,6 +30,16 @@ To find and fix crashes and errors quickly, the App (iOS, Android, and Mac) send
 - **What is not sent**: reminder titles, times, voice transcription text, or anything else you enter. Before sending, the device removes any email addresses, phone numbers, device names, and computer user names that might appear in the report. No screenshots, accounts, or other identifying information are attached.
 - **How to turn it off**: turning off Anonymous Usage Stats (on Mac, Anonymous Usage Stats & Crash Reports) also stops crash reports.
 - **At the network level**: Sentry receives the IP address the request comes from and may use it to infer your approximate country or region; it is not linked to your identity.
+
+### Apple Ads Install Source (new iPhone installs only, follows the Anonymous Usage Stats switch)
+
+To learn whether installs from Apple Ads ads actually go on to use the App, the iPhone version runs a single first-party ad attribution check after a **new install**:
+
+- **How it works**: Apple's AdServices framework generates a one-time attribution token, which the App **sends directly to Apple** (`api-adservices.apple.com`) to look up the attribution. It does not go through our servers. The token is used only in memory and is never stored or logged; Apple's raw response is parsed only on your device.
+- **What is recorded**: the result (came from an Apple Ads ad / did not / could not be determined); if it came from an ad, also the campaign, ad group and ad IDs and the download type (first download, redownload, etc.). This is sent to our self-hosted Umami as one Anonymous Usage Stats record, like the stats above.
+- **What we don't do**: we don't show the "Allow tracking" prompt, don't read the advertising identifier (IDFA), don't include any third-party advertising or attribution SDK, and don't use the data for cross-app tracking or retargeting. Fields Apple returns that we don't need, such as click time and country or region, are discarded.
+- **When it runs**: only within 24 hours of a new install; devices that had the App installed before this version are never checked. At most one result is recorded per install.
+- **How to turn it off**: turn off Anonymous Usage Stats. After that, no token is generated and no lookup is made, and any result not yet sent is deleted.
 
 ### Checking for Updates (Android and Mac versions)
 
