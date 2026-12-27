@@ -4,7 +4,7 @@ lang: en-US
 ---
 # Twnkle Privacy Policy
 
-Effective date: 2026-12-06
+Effective date: 2026-12-27
 
 Twnkle (the "App") is a local-first reminder tool. Our principle is simple: **your data stays on your own devices and in your own iCloud, and we do not collect any of your personal information.** The only exceptions are the ones described below: "Anonymous Usage Stats" (see Section 1) sends anonymous activity records, which contain none of your content, to a statistics service we host ourselves, and if the App hits an error or crashes it also sends an anonymous crash report (see Section 1); both share one switch that you can turn off at any time; on a new iPhone install, while Anonymous Usage Stats is on, the App sends a one-time ad attribution token directly to Apple to check whether the install came from an Apple Ads ad (see Section 1); the Android and Mac versions request a version manifest from our website when they check for updates (see Section 1); and unlocking Pro on Android requires you to email us yourself to request an activation code (see Section 4).
 
@@ -52,7 +52,7 @@ These requests do not carry your task content, account, or any device identifier
 
 ## 2. Where Data Is Stored
 
-- **On your device**: All reminder data is stored in the App's sandbox on your device.
+- **On your device**: All reminder data is stored in the App's sandbox on your device. The App also keeps a history here of when you complete, snooze, reschedule or otherwise act on a reminder, and whether you typed or spoke it, to build your year in review. The App does not sync or upload this history, and it is not part of the App's own backups.
 - **Your iCloud Drive (optional)**: If you are signed in to iCloud and have iCloud Drive turned on, the App backs up snapshots of your data to the App's own dedicated container in **your own iCloud account**, so you can restore them after switching devices or reinstalling. This data is stored by Apple under its [iCloud privacy policy](https://www.apple.com/legal/privacy/), and the developer cannot access it.
 - **Backups on Android**: Backup files are written to a folder you choose yourself and stay in your own keeping. They do not pass through our servers.
 - **Sync across Apple devices (iCloud / CloudKit)**: Between iPhone, iPad, and Mac signed in to the same iCloud account, the App uses Apple's CloudKit to sync your tasks (title, the original text you typed, time, repeat rule, reminder mode, and list) and the status of each reminder (completed, snoozed, overdue, and so on). This data is kept in the **CloudKit private database of your own iCloud account**, stored by Apple under its privacy policy, and the developer cannot access it. Sync turns on automatically when you are signed in to iCloud; there is no separate switch in the App, and the sync status is shown in Settings → Sync Across Devices. Sync stops if you sign out of iCloud. The Android version does not take part in sync.
